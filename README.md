@@ -1,19 +1,7 @@
 # act8formulario
 
-A new Flutter project created with FlutLab - https://flutlab.io
+<img width="1298" height="893" alt="image" src="https://github.com/user-attachments/assets/2b4716b3-1616-472a-9163-049be3ecca68" />
 
-## Getting Started
+<img width="1332" height="1010" alt="image" src="https://github.com/user-attachments/assets/92f6f5df-237f-4e4d-a44c-a3c7647d78d9" />
 
-A few resources to get you started if this is your first Flutter project:
-
-- https://flutter.dev/docs/get-started/codelab
-- https://flutter.dev/docs/cookbook
-
-For help getting started with Flutter, view our
-https://flutter.dev/docs, which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-
-## Getting Started: FlutLab - Flutter Online IDE
-
-- How to use FlutLab? Please, view our https://flutlab.io/docs
-- Join the discussion and conversation on https://flutlab.io/residents
+<img width="1301" height="960" alt="image" src="https://github.com/user-attachments/assets/45d2ee6a-5587-4835-aa5f-dbfa0e83d331" />
